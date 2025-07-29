@@ -1,39 +1,52 @@
 # Manager Classes
 > ### Entity Manager
-abcd
+Extends Node2D
+*abcd
+
 > ### Ship Manager
-edfg
+Extends ShipSystemBase
 
 ***
 # Entity Classes
 > ### Entity Base
-abcd
+Extends Node2D
+
 ## Enemy Classes
 > ### Basic Enemy
-abcd
+Extends EntityBase
+
 ## Torpedo Classes
 > ### Basic Torpedo
-abcd
+Extends EntityBase
 
 ***
 # Ship System Classes
 > ### Ship System Base
-abcd
+Extends Node2D
+
 > ### Ship  AI
-abcd
+Extends ShipSystemBase
+
 > ### Ship Bulk
-abcd
+Extends ShipSystemBase
+
 > ### Ship Engine
-abcd
+Extends ShipSystemBase
+
 > ### Ship LIDAR
-abcd
+Extends ShipSystemBase
+
 > ### Ship Menu
-abcd
+Extends ShipSystemBase
+
 > ### Ship Oxy
-abcd
+Extends ShipSystemBase
+
 > ### Ship Power
-abcd
+Extends ShipSystemBase
+
 > ### Ship Target
-abcd
+Extends ShipSystemBase
+
 > ### Ship Weapons
-abcd
+Extends ShipSystemBase
