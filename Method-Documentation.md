@@ -1,4 +1,4 @@
-# Manager Classes
+# **Manager Classes**
 > > > ## Entity Manager
 >>abcd
 ## Ship Manager
