@@ -1,4 +1,4 @@
-## Menu Controls
+### Menu Controls
 * Shift+Q..........Overview screen
 * Shift+W..........Power distribution screen
 * Shift+E..........AI screen
