@@ -1,39 +1,39 @@
-# **Manager Classes**
-> > > ## Entity Manager
->>abcd
-## Ship Manager
+# Manager Classes
+> ## Entity Manager
+abcd
+> ## Ship Manager
 edfg
 
 ***
 # Entity Classes
-## Entity Base
+> ## Entity Base
 abcd
 ## Enemy Classes
-### Basic Enemy
+> ### Basic Enemy
 abcd
 ## Torpedo Classes
-### Basic Torpedo
+> ### Basic Torpedo
 abcd
 
 ***
 # Ship System Classes
-## Ship System Base
+> ## Ship System Base
 abcd
-## Ship  AI
+> ## Ship  AI
 abcd
-## Ship Bulk
+> ## Ship Bulk
 abcd
-## Ship Engine
+> ## Ship Engine
 abcd
-## Ship LIDAR
+> ## Ship LIDAR
 abcd
-## Ship Menu
+> ## Ship Menu
 abcd
-## Ship Oxy
+> ## Ship Oxy
 abcd
-## Ship Power
+> ## Ship Power
 abcd
-## Ship Target
+> ## Ship Target
 abcd
-## Ship Weapons
+> ## Ship Weapons
 abcd
