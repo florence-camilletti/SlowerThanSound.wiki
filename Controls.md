@@ -15,22 +15,22 @@ TBD
 ***
 
 ## AI Controls
--auto
+* auto
 ***
 
 ## Targeting and Fire Controls
-Shift+U...Select target
-Shift+J...Select torpedo
-Shift+K...Fire torpedo
+* Shift+U...Select target
+* Shift+J...Select torpedo
+* Shift+K...Fire torpedo
 ***
 
 ## Engine Controls
-Shift+U...Set speed
-Shift+J...Emergency stop/acclerate
-Shift+I...Set heading
-Shift+K...Emergency turn
-Shift+O...Set depth
-Shift+L...Emergency dive/surface
+* Shift+U...Set speed
+* Shift+J...Emergency stop/acclerate
+* Shift+I...Set heading
+* Shift+K...Emergency turn
+* Shift+O...Set depth
+* Shift+L...Emergency dive/surface
 ***
 
 ## Oxygen Controls
@@ -38,13 +38,13 @@ TBD
 ***
 
 ## Bulkhead Controls
--auto
+* auto
 ***
 
 ## Weapons Controls
--auto
+* auto
 ***
 
 ## LIDAR Controls 
-Shift+K...Set auto-ping
-Shift+L...Manual ping
+* Shift+K...Set auto-ping
+* Shift+L...Manual ping
