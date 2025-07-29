@@ -1,4 +1,4 @@
-## Menu Controls
+# Menu Controls
 * Shift+Q..........Overview screen
 * Shift+W..........Power distribution screen
 * Shift+E..........AI screen
@@ -10,21 +10,21 @@
 * Shift+T/Shift+G..LIDAR screen
 ***
 
-## Power Controls
+# Power Controls
 TBD
 ***
 
-## AI Controls
+# AI Controls
 * auto
 ***
 
-## Targeting and Fire Controls
+# Targeting and Fire Controls
 * Shift+U...Select target
 * Shift+J...Select torpedo
 * Shift+K...Fire torpedo
 ***
 
-## Engine Controls
+# Engine Controls
 * Shift+U...Set speed
 * Shift+J...Emergency stop/acclerate
 * Shift+I...Set heading
@@ -33,18 +33,18 @@ TBD
 * Shift+L...Emergency dive/surface
 ***
 
-## Oxygen Controls
+# Oxygen Controls
 TBD
 ***
 
-## Bulkhead Controls
+# Bulkhead Controls
 * auto
 ***
 
-## Weapons Controls
+# Weapons Controls
 * auto
 ***
 
-## LIDAR Controls 
+# LIDAR Controls 
 * Shift+K...Set auto-ping
 * Shift+L...Manual ping
