@@ -10,5 +10,11 @@ abcd
 
 ***
 > # Ship Manager  
-Extends ShipSystemBase  
+> Extends ShipSystemBase  
 * s  
+### Properties  
+abcd  
+### Constructors  
+abcd  
+### Methods  
+abcd  
