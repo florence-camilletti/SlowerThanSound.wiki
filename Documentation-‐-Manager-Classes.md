@@ -1,5 +1,5 @@
 > # Entity Manager  
-Extends Node2D  
+> Extends Node2D  
 * abcd  
 ### Properties  
 abcd  
