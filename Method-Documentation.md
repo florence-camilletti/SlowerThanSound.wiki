@@ -1,5 +1,5 @@
 # Manager Classes  
-### Entity Manager  
+> ### Entity Manager  
 Extends Node2D  
 * abcd  
 
