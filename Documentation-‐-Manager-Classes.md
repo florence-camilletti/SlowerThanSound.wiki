@@ -1,8 +1,7 @@
-# Manager Classes  
-> ## Entity Manager  
+> # Entity Manager  
 Extends Node2D  
 * abcd  
 
-> ## Ship Manager  
+> # Ship Manager  
 Extends ShipSystemBase  
 * s  
