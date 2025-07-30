@@ -1,20 +1,20 @@
 > # Entity Manager  
 > Extends Node2D  
-* abcd  
+
 ### Properties  
-abcd  
+* abcd
 ### Constructors  
-abcd  
+* abcd
 ### Methods  
-abcd  
+* abcd
 
 ***
 > # Ship Manager  
 > Extends ShipSystemBase  
-* s  
+
 ### Properties  
-abcd  
+* abcd
 ### Constructors  
-abcd  
+* abcd
 ### Methods  
-abcd  
+* abcd
