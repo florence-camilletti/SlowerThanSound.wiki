@@ -1,53 +1,53 @@
-# Manager Classes
-> ### Entity Manager
-Extends Node2D
-*abcd*
+# Manager Classes  
+> ### Entity Manager  
+Extends Node2D  
+*abcd  
 
-> ### Ship Manager
-Extends ShipSystemBase
-*s*
-
-***
-# Entity Classes
-> ### Entity Base
-Extends Node2D
-
-## Enemy Classes
-> ### Basic Enemy
-Extends EntityBase
-
-## Torpedo Classes
-> ### Basic Torpedo
-Extends EntityBase
+> ### Ship Manager  
+Extends ShipSystemBase  
+*s  
 
 ***
-# Ship System Classes
-> ### Ship System Base
-Extends Node2D
+# Entity Classes  
+> ### Entity Base  
+Extends Node2D  
 
-> ### Ship  AI
-Extends ShipSystemBase
+## Enemy Classes  
+> ### Basic Enemy  
+Extends EntityBase  
 
-> ### Ship Bulk
-Extends ShipSystemBase
+## Torpedo Classes  
+> ### Basic Torpedo  
+Extends EntityBase  
 
-> ### Ship Engine
-Extends ShipSystemBase
+***
+# Ship System Classes  
+> ### Ship System Base  
+Extends Node2D  
 
-> ### Ship LIDAR
-Extends ShipSystemBase
+> ### Ship  AI  
+Extends ShipSystemBase  
 
-> ### Ship Menu
-Extends ShipSystemBase
+> ### Ship Bulk  
+Extends ShipSystemBase  
 
-> ### Ship Oxy
-Extends ShipSystemBase
+> ### Ship Engine  
+Extends ShipSystemBase  
 
-> ### Ship Power
-Extends ShipSystemBase
+> ### Ship LIDAR  
+Extends ShipSystemBase  
 
-> ### Ship Target
-Extends ShipSystemBase
+> ### Ship Menu  
+Extends ShipSystemBase  
 
-> ### Ship Weapons
-Extends ShipSystemBase
+> ### Ship Oxy  
+Extends ShipSystemBase  
+
+> ### Ship Power  
+Extends ShipSystemBase  
+
+> ### Ship Target  
+Extends ShipSystemBase  
+
+> ### Ship Weapons  
+Extends ShipSystemBase  
